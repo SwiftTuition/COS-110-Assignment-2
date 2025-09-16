@@ -1,0 +1,71 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+main
+*.exe
+*.out
+*.app
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Coverage files (gcov)
+*.gcno
+*.gcda
+*.gcov
+
+# VS Code settings (keep project settings, ignore user settings)
+.vscode/settings.json
+.vscode/launch.json.user
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Linux temporary files
+*~
+.*.swp
+.*.swo
+
+# Temporary build files
+*.tmp
+*.temp
+
+# Log files
+*.log
+
+# Editor backup files
+*.bak
+*.backup
+*~
+
+# Core dumps
+core
+*.core
+
+# Valgrind output files
+valgrind-out.txt
+massif.out.*
+callgrind.out.*
+
+# Codespaces specific
+.devcontainer/
+
+# Archive files (prevent accidental commits of zip submissions)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Student submission files pattern (just in case)
+u????????.zip

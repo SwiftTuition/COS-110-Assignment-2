@@ -1,0 +1,112 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Project",
+            "type": "shell",
+            "command": "make",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Clean Project",
+            "type": "shell",
+            "command": "make",
+            "args": ["clean"],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            }
+        },
+        {
+            "label": "Run Project",
+            "type": "shell",
+            "command": "make",
+            "args": ["run"],
+            "group": "test",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            },
+            "dependsOn": "Build Project"
+        },
+        {
+            "label": "Memory Check (Valgrind)",
+            "type": "shell",
+            "command": "make",
+            "args": ["mem"],
+            "group": "test",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            },
+            "dependsOn": "Build Project"
+        },
+        {
+            "label": "Direct Compile (Assignment Method)",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-g",
+                "-std=c++98",
+                "-Wall",
+                "-Werror",
+                "QueryResponse.cpp",
+                "BooleanElement.cpp",
+                "CharacterElement.cpp",
+                "Column.cpp",
+                "IntegerElement.cpp",
+                "RealElement.cpp",
+                "TextElement.cpp",
+                "BooleanColumn.cpp",
+                "CharacterColumn.cpp",
+                "Query.cpp",
+                "IntegerColumn.cpp",
+                "RealValueColumn.cpp",
+                "TextColumn.cpp",
+                "Database.cpp",
+                "InsertQuery.cpp",
+                "RemoveQuery.cpp",
+                "SearchQuery.cpp",
+                "UpdateQuery.cpp",
+                "main.cpp",
+                "-o",
+                "main"
+            ],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
